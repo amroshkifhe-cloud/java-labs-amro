@@ -17,7 +17,7 @@ public class ProjectTask {
 
     public boolean isUrgent() {
         return isUrgent;
-    }
+    }4
 
     public String getTitle() {
         return title;
